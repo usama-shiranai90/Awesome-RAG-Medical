@@ -25,9 +25,9 @@ Latest research papers (arXiv):
 
 | Paper | Authors | Submitted |
 | --- | --- | --- |
-| [A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation](http://arxiv.org/abs/2611.37839v1) | Jungseob Lee, Sugyeong Eo et al. | 2026-11-27 |
-| [Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications](http://arxiv.org/abs/2611.37484v1) | Selene Báez Santamaría, Patric Salvisberg et al. | 2026-11-27 |
-| [Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints](http://arxiv.org/abs/2611.37400v1) | Georgios Feretzakis, Alexandros Papaspyridis | 2026-11-27 |
+| [EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG](http://arxiv.org/abs/2612.07423v1) | Jigyansha Jeevan Rout, Amlan Anurag | 2026-12-04 |
+| [From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation](http://arxiv.org/abs/2612.07324v1) | Holle Meding, Aurel Daugs | 2026-12-04 |
+| [Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking](http://arxiv.org/abs/2612.06892v1) | Jeewoo Yoon, Seong Choi et al. | 2026-12-04 |
 
 ### RAG in healthcare
 
@@ -35,17 +35,17 @@ Latest research papers (arXiv):
 
 | Paper | Authors | Submitted |
 | --- | --- | --- |
+| [CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation](http://arxiv.org/abs/2612.05878v1) | Jintao Zhu, Yi Gu et al. | 2026-12-03 |
 | [Confidence-Based Adaptive Retrieval Fails Where It Matters Most: A Paradox in Biomedical Question Answering](http://arxiv.org/abs/2611.33210v1) | Chengying She, Siyu Deng et al. | 2026-11-23 |
 | [Next-Generation Segmentation in Radiotherapy: A Narrative Review from Atlas-Based Methods to Agentic Vision-Language Models](http://arxiv.org/abs/2611.12085v1) | Josef A. Buchner, Richard Osuala et al. | 2026-11-09 |
-| [Operation-aware Multimodal Clinical Decision Support System for ICU Discharge Risk Assessment](http://arxiv.org/abs/2611.11960v1) | Guoqing Zhang, Rafik Hadfi et al. | 2026-11-09 |
 
 Latest clinical articles (PubMed):
 
 | Article | Authors | Published |
 | --- | --- | --- |
 | [Large Language Models in Clinical Neurology: A Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43056665/) | Gorenshtein A, Shihada K et al. | 2027 Feb |
+| [Evidence-Informed Occupational Therapy Decision Support Using Graph Retrieval-Augmented Generation.](https://pubmed.ncbi.nlm.nih.gov/42642958/) | Kutsuna I, Tomiyama N et al. | 2027 Jan |
 | [Artificial intelligence hallucinations in large language models for medical education and healthcare: a scoping review of detection, mitigation, and governance.](https://pubmed.ncbi.nlm.nih.gov/42993682/) | Heydari S, Alavi ZS | 2026 Dec 31 |
-| [Autonomous radiotherapy planning via agentic orchestration using a multimodal TPS-integrated compound AI platform.](https://pubmed.ncbi.nlm.nih.gov/42466075/) | Matthew Maniscalco A, Kyun Park Y et al. | 2026 Dec 31 |
 
 ### RAG for clinical decision-making
 
@@ -53,9 +53,17 @@ Latest research papers (arXiv):
 
 | Paper | Authors | Submitted |
 | --- | --- | --- |
-| [Rethinking Document Indexing for LLM-based Analysis](http://arxiv.org/abs/2611.31679v1) | Donna Pham, Zhongwei Xu et al. | 2026-11-23 |
-| [Confidence-Based Adaptive Retrieval Fails Where It Matters Most: A Paradox in Biomedical Question Answering](http://arxiv.org/abs/2611.33210v1) | Chengying She, Siyu Deng et al. | 2026-11-23 |
-| [A Neurosymbolic Multimodal Framework for 30-Day Diabetic Readmission Prediction: Integrating Structured EHR Data, Dense Clinical Embeddings, and Knowledge-Grounded Symbolic Extraction](http://arxiv.org/abs/2611.25236v1) | Una Suman Kumar Patro, Sibangi Subhadarsani et al. | 2026-11-18 |
+| [CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation](http://arxiv.org/abs/2612.05878v1) | Jintao Zhu, Yi Gu et al. | 2026-12-03 |
+| [PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium](http://arxiv.org/abs/2612.05509v1) | Zhangming Niu, Li Fu et al. | 2026-12-03 |
+| [Language Model Enhanced Adaptive Designs for Power and Participant Welfare](http://arxiv.org/abs/2612.04836v1) | Yanping Li, Waverly Wei et al. | 2026-12-03 |
+
+Latest clinical articles (PubMed):
+
+| Article | Authors | Published |
+| --- | --- | --- |
+| [Large Language Models in Clinical Neurology: A Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43056665/) | Gorenshtein A, Shihada K et al. | 2027 Feb |
+| [Evidence-Informed Occupational Therapy Decision Support Using Graph Retrieval-Augmented Generation.](https://pubmed.ncbi.nlm.nih.gov/42642958/) | Kutsuna I, Tomiyama N et al. | 2027 Jan |
+| [AI-Assisted HPO-Based Phenotyping for Molecular Diagnosis in Genetic Epilepsies: Current Evidence and Clinical Perspectives.](https://pubmed.ncbi.nlm.nih.gov/43132119/) | Pintilie IM, Roza E et al. | 2026 Dec 3 |
 
 ### RAG for medication and health
 
@@ -72,8 +80,8 @@ Latest clinical articles (PubMed):
 | Article | Authors | Published |
 | --- | --- | --- |
 | [Retrieval augmented large language model system for comprehensive drug contraindications.](https://pubmed.ncbi.nlm.nih.gov/41531551/) | Bang B, Yoon J et al. | 2026 Dec |
+| [WhatsApp-based drug information chatbot for patients with hypertension, hyperlipidaemia and hyperglycaemia in Hong Kong.](https://pubmed.ncbi.nlm.nih.gov/43112250/) | Xu L, Choi HCW et al. | 2026 |
 | [Evaluating Large Language Model-Generated Virtual Hypertension Patients as Proxies for Real Patient Perspectives: Comparative Study.](https://pubmed.ncbi.nlm.nih.gov/43094353/) | Wang Y, Liu H et al. | 2026 Nov 24 |
-| [Effects of a Personalized Retrieval-Augmented Generation Chatbot on Information Needs in Patients With Chronic Kidney Disease: Mixed Methods Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43024358/) | Hwang HJ, Kim J et al. | 2026 Nov 13 |
 
 ### Agentic AI, RAG, and healthcare
 
@@ -99,18 +107,18 @@ Latest clinical articles (PubMed):
 
 | Resource | Description | Updated |
 | --- | --- | --- |
-| [justin-marian/awesome-medical-rag](https://github.com/justin-marian/awesome-medical-rag) | ⭐ Awesome Medical QA/RAG: A curated collection of 250+ papers, datasets, and benchmarks for Healthcare AI, Medical RAG, Knowledge Graphs, Clinical LLMs, and Multilingual Reasoning. | 2026-11-06 |
+| [justin-marian/awesome-medical-rag](https://github.com/justin-marian/awesome-medical-rag) | ⭐ Awesome Medical QA/RAG: A curated collection of 350+ papers, datasets, and benchmarks for Healthcare AI, Medical RAG, Knowledge Graphs, Clinical LLMs, and Multilingual Reasoning. | 2026-12-06 |
 | [SDaniel7official/Patient-Medical-RAG-LLM-System-for-Rural-Healthcare](https://github.com/SDaniel7official/Patient-Medical-RAG-LLM-System-for-Rural-Healthcare) | Retrieval-Augmented Generation (RAG) system for querying patient medical history from EHR datasets. Combines semantic search, patient-level metadata filtering, and LLM-based generation to produce structured clinical reports. Designed for accurate, context-aware retrieval and efficient analysis of longitudinal patient data. | 2026-03-23 |
 
 #### Tools & implementations
 
 | Resource | Description | Updated |
 | --- | --- | --- |
-| [prathibaakkinapelly/Healthcare-Document-Q-A-Assistant-using-RAG](https://github.com/prathibaakkinapelly/Healthcare-Document-Q-A-Assistant-using-RAG) | A Python-based Healthcare Document Q&A Assistant using Retrieval-Augmented Generation (RAG) to retrieve relevant information from healthcare documents and generate context-aware answers using LLMs, semantic search, and ChromaDB. | 2026-11-30 |
-| [phentrieve/phentrieve](https://github.com/phentrieve/phentrieve) | AI-powered system for mapping clinical text to Human Phenotype Ontology (HPO) terms using Retrieval-Augmented Generation (RAG). Features Python CLI/library, FastAPI backend, and Vue.js frontend for interactive phenotype extraction from medical texts. | 2026-11-09 |
-| [emmabeck960/RAG-Powered-Medical-Assistant](https://github.com/emmabeck960/RAG-Powered-Medical-Assistant) | A healthcare AI project exploring retrieval-augmented generation to answer medical questions using relevant clinical source documents. Combines document processing, semantic search, and language model responses, with an emphasis on source attribution, retrieval quality, and responsible use of AI in healthcare information workflows. | 2026-11-29 |
-| [saadktk10/reducing-hallucination-in-healthcare-using-agentic-ai-in-rag](https://github.com/saadktk10/reducing-hallucination-in-healthcare-using-agentic-ai-in-rag) | Research project exploring methods to reduce hallucinations in Agentic AI systems using Retrieval-Augmented Generation (RAG) | 2026-11-12 |
+| [phentrieve/phentrieve](https://github.com/phentrieve/phentrieve) | AI-powered system for mapping clinical text to Human Phenotype Ontology (HPO) terms using Retrieval-Augmented Generation (RAG). Features Python CLI/library, FastAPI backend, and Vue.js frontend for interactive phenotype extraction from medical texts. | 2026-12-06 |
+| [kataripremdeep/AI-MEDICAL-CHATBOT-WITH-RAG](https://github.com/kataripremdeep/AI-MEDICAL-CHATBOT-WITH-RAG) | An AI-powered medical chatbot using Retrieval-Augmented Generation (RAG) to provide accurate, context-based healthcare information. It retrieves relevant data from trusted medical documents using vector search and generates meaningful responses through LLMs, helping users understand medical conditions while reducing misinformation. | 2026-12-06 |
+| [delowarcse/cliniq-rag](https://github.com/delowarcse/cliniq-rag) | Evaluation-first clinical RAG: hybrid retrieval, cited answers from Claude, faithfulness benchmark over MedlinePlus; rag, llm, claude, retrieval-augmented-generation, evaluation, fastapi, healthcare | 2026-12-04 |
 | [harish004k/healthcare-RAG-Assistant](https://github.com/harish004k/healthcare-RAG-Assistant) | An AI-powered RAG (Retrieval-Augmented Generation) Chatbot that allows users to upload PDF documents and ask questions based on their content. Uses document extraction, text chunking, vector embeddings, and similarity search to retrieve relevant information and generate accurate, context-aware responses using Large Language Models (LLMs). | 2026-11-24 |
+| [rayen-merai/t1d-rag](https://github.com/rayen-merai/t1d-rag) | A Retrieval-Augmented Generation (RAG) chatbot that answers questions about type 1 diabetes | 2026-12-06 |
 
 #### Tutorials & examples
 
@@ -119,7 +127,6 @@ Latest clinical articles (PubMed):
 | [intersystems-community/FHIR-AI-Hackathon-Kit](https://github.com/intersystems-community/FHIR-AI-Hackathon-Kit) | Hands-on Jupyter tutorials for InterSystems IRIS for Health: load CSV and FHIR data, query with Python and SQL, vector search, LangChain AI agents and MCP servers. | 2026-11-29 |
 | [suyash469/rag1](https://github.com/suyash469/rag1) | AI Medical Chatbot with RAG Tutorial (HUGGINGFACE & LANGCHAIN) \| AI in healthcare | 2026-05-11 |
 | [kkaileni/LangGraphRagAgent](https://github.com/kkaileni/LangGraphRagAgent) | A Rag agent that analyzes company healthcare policy and website to answer questions , code is based on the freecodecamp tutorial | 2025-11-07 |
-| [KalbeDigitalLab/cdtalks-healthcare-tutorial](https://github.com/KalbeDigitalLab/cdtalks-healthcare-tutorial) | A Solution Accelerator for the RAG pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences. This includes most common requirements and best practices. | 2024-07-24 |
 
-Last generated: 2026-11-30 13:26 UTC
+Last generated: 2026-12-07 13:09 UTC
 <!-- GENERATED:END -->
